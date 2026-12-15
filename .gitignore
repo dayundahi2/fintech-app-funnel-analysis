@@ -1,0 +1,6 @@
+# 실제 공개 로그(52MB)는 저장소에 올리지 않는다. src/real_data_check.py가 자동으로 내려받는다.
+data/raw/*.csv
+data/raw/*.zip
+__pycache__/
+*.pyc
+.DS_Store

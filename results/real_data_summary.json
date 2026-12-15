@@ -1,0 +1,107 @@
+{
+  "source": {
+    "name": "Using Process Mining to Reduce Fraud in Digital Onboarding (MDPI Fintech)",
+    "url": "https://github.com/Mcamilo/Onboarding-Fintech-Event-Log",
+    "license": "CC BY 4.0",
+    "period": "2020-09-25 ~ 2022-11-01"
+  },
+  "n_cases": 13388,
+  "n_events": 537094,
+  "n_activities": 55,
+  "outcome": {
+    "approved": 8852,
+    "approved_pct": 66.12,
+    "rejected": 4550,
+    "rejected_pct": 33.99,
+    "other": 310,
+    "other_pct": 2.32
+  },
+  "stages": [
+    {
+      "activity": "NewLeadCreated",
+      "label": "리드 생성(가입 시작)",
+      "cases": 13274,
+      "pct": 99.15
+    },
+    {
+      "activity": "TermsAcceptanceInsertion",
+      "label": "약관 동의",
+      "cases": 13278,
+      "pct": 99.18
+    },
+    {
+      "activity": "PersonalInfoInsertion",
+      "label": "개인정보 입력",
+      "cases": 13214,
+      "pct": 98.7
+    },
+    {
+      "activity": "DocumentPictureReference",
+      "label": "신분증 촬영",
+      "cases": 13294,
+      "pct": 99.3
+    },
+    {
+      "activity": "DocumentOCR",
+      "label": "신분증 OCR",
+      "cases": 13211,
+      "pct": 98.68
+    },
+    {
+      "activity": "DocumentValidation",
+      "label": "신분증 검증",
+      "cases": 13279,
+      "pct": 99.19
+    },
+    {
+      "activity": "SelfieLiveness",
+      "label": "셀피 라이브니스",
+      "cases": 13331,
+      "pct": 99.57
+    },
+    {
+      "activity": "FaceMatchRequest",
+      "label": "얼굴 대조",
+      "cases": 13346,
+      "pct": 99.69
+    },
+    {
+      "activity": "LeadApproved",
+      "label": "승인",
+      "cases": 8852,
+      "pct": 66.12
+    }
+  ],
+  "failures": {
+    "서류(신분증) 실패": {
+      "cases": 1486,
+      "pct": 11.1,
+      "among_rejected_pct": 27.38
+    },
+    "셀피 실패": {
+      "cases": 238,
+      "pct": 1.78,
+      "among_rejected_pct": 3.58
+    },
+    "서류+셀피 동시 실패": {
+      "cases": 324,
+      "pct": 2.42,
+      "among_rejected_pct": 6.09
+    }
+  },
+  "retry_per_case": {
+    "신분증 촬영": 1.8,
+    "신분증 OCR": 1.77,
+    "셀피 라이브니스": 1.21
+  },
+  "fraud": {
+    "overall_pct": 5.56,
+    "among_rejected_pct": 13.52,
+    "among_approved_pct": 1.45
+  },
+  "duration": {
+    "p50_min": 17.8,
+    "p90_hours": 367.6,
+    "p99_days": 149.6
+  }
+}

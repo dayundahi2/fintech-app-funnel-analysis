@@ -1,0 +1,12 @@
+segment_type,segment_value,users,converted_users,conversion_pct
+channel,referral,2587,1816.0,70.2
+channel,organic,4906,3058.0,62.33
+channel,affiliate,1533,832.0,54.27
+channel,paid_search,2936,1474.0,50.2
+channel,sns_ad,3038,1286.0,42.33
+device_os,iOS,6839,4015.0,58.71
+device_os,Android,8161,4451.0,54.54
+hour_band,18-24 저녁,5088,2917.0,57.33
+hour_band,06-12 오전,4220,2419.0,57.32
+hour_band,12-18 오후,4670,2625.0,56.21
+hour_band,00-06 새벽,1022,505.0,49.41

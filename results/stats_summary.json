@@ -1,0 +1,373 @@
+{
+  "n_users": 15000,
+  "n_events": 98721,
+  "n_sessions": 17744,
+  "converted_users": 8466,
+  "user_conversion_pct": 56.44,
+  "session_conversion_pct": 47.89,
+  "funnel": [
+    {
+      "step_no": 1,
+      "step_label": "앱 실행·랜딩",
+      "users": 15000,
+      "prev": 15000,
+      "pass_pct": 100.0,
+      "drop_pct": 0.0
+    },
+    {
+      "step_no": 2,
+      "step_label": "약관 화면 진입",
+      "users": 14664,
+      "prev": 15000,
+      "pass_pct": 97.76,
+      "drop_pct": 2.24
+    },
+    {
+      "step_no": 3,
+      "step_label": "약관 동의 완료",
+      "users": 12519,
+      "prev": 14664,
+      "pass_pct": 85.37,
+      "drop_pct": 14.63
+    },
+    {
+      "step_no": 4,
+      "step_label": "본인인증 요청",
+      "users": 11650,
+      "prev": 12519,
+      "pass_pct": 93.06,
+      "drop_pct": 6.94
+    },
+    {
+      "step_no": 5,
+      "step_label": "본인인증 완료",
+      "users": 10852,
+      "prev": 11650,
+      "pass_pct": 93.15,
+      "drop_pct": 6.85
+    },
+    {
+      "step_no": 6,
+      "step_label": "신분증 촬영·OCR",
+      "users": 9395,
+      "prev": 10852,
+      "pass_pct": 86.57,
+      "drop_pct": 13.43
+    },
+    {
+      "step_no": 7,
+      "step_label": "신분증 검증 완료",
+      "users": 8821,
+      "prev": 9395,
+      "pass_pct": 93.89,
+      "drop_pct": 6.11
+    },
+    {
+      "step_no": 8,
+      "step_label": "계좌개설 완료",
+      "users": 8466,
+      "prev": 8821,
+      "pass_pct": 95.98,
+      "drop_pct": 4.02
+    }
+  ],
+  "os": {
+    "ios_pct": 58.71,
+    "android_pct": 54.54,
+    "diff_pctp": -4.17,
+    "ci": [
+      -5.76,
+      -2.58
+    ],
+    "p_value": 2.943920282145699e-07,
+    "cramers_v": 0.041726819434404,
+    "ios_n": 6839,
+    "android_n": 8161
+  },
+  "channel": {
+    "overall_p": 1.0646046931062478e-120,
+    "cramers_v": 0.1938702917572577,
+    "groups": {
+      "affiliate": {
+        "n": 1533,
+        "converted": 832,
+        "rate": 54.27,
+        "ci": [
+          51.77,
+          56.75
+        ]
+      },
+      "organic": {
+        "n": 4906,
+        "converted": 3058,
+        "rate": 62.33,
+        "ci": [
+          60.97,
+          63.68
+        ]
+      },
+      "paid_search": {
+        "n": 2936,
+        "converted": 1474,
+        "rate": 50.2,
+        "ci": [
+          48.4,
+          52.01
+        ]
+      },
+      "referral": {
+        "n": 2587,
+        "converted": 1816,
+        "rate": 70.2,
+        "ci": [
+          68.41,
+          71.93
+        ]
+      },
+      "sns_ad": {
+        "n": 3038,
+        "converted": 1286,
+        "rate": 42.33,
+        "ci": [
+          40.58,
+          44.1
+        ]
+      }
+    }
+  },
+  "hour_band": {
+    "night_pct": 49.41,
+    "day_pct": 56.95,
+    "diff_pctp": -7.54,
+    "p_value": 2.6871973718123895e-06,
+    "chi2_p": 3e-05,
+    "night_n": 1022,
+    "groups": {
+      "00-06 새벽": 49.41,
+      "06-12 오전": 57.32,
+      "12-18 오후": 56.21,
+      "18-24 저녁": 57.33
+    }
+  },
+  "auth_night_vs_day": {
+    "day_fail_pct": 5.87,
+    "night_fail_pct": 11.56,
+    "diff_pctp": 5.69,
+    "p_value": 3.32004885377777e-24
+  },
+  "latency_id_capture": {
+    "chi2_p": 5.45646285058076e-10,
+    "trend_p": 5.715313657684955e-10,
+    "trend_r": -0.05964466625812903,
+    "rates": {
+      "<1s": 77.58,
+      "1~2s": 76.25,
+      "2~4s": 72.79,
+      "4s+": 65.08
+    },
+    "n": {
+      "<1s": 2177,
+      "1~2s": 5260,
+      "2~4s": 2841,
+      "4s+": 504
+    },
+    "lt1s_vs_4s_diff": -12.5,
+    "lt1s_vs_4s_p": 4.61986728544631e-09
+  },
+  "latency_fail_by_bucket": {
+    "<0.5s": {
+      "events": 30635,
+      "fail_pct": 1.73
+    },
+    "0.5~1s": {
+      "events": 32725,
+      "fail_pct": 3.98
+    },
+    "1~2s": {
+      "events": 23948,
+      "fail_pct": 7.75
+    },
+    "2~4s": {
+      "events": 9624,
+      "fail_pct": 11.92
+    },
+    "4s+": {
+      "events": 1789,
+      "fail_pct": 22.41
+    }
+  },
+  "latency_fail_chi2_p": 0.0,
+  "retry": {
+    "session_step_units": 95934,
+    "first_try_fail_units": 4843,
+    "first_try_fail_pct": 5.05,
+    "retried_units": 2670,
+    "retry_attempt_pct": 55.13,
+    "recovered_after_retry": 2393,
+    "recovered_pct": 89.63,
+    "recovered_of_first_fail_pct": 49.41
+  },
+  "error_recovery": {
+    "AUTH_TIMEOUT": {
+      "fails": 860,
+      "recovered_pct": 59.3
+    },
+    "ID_MISMATCH": {
+      "fails": 467,
+      "recovered_pct": 19.06
+    },
+    "NETWORK_DROP": {
+      "fails": 1423,
+      "recovered_pct": 43.43
+    },
+    "OCR_LOW_QUALITY": {
+      "fails": 1487,
+      "recovered_pct": 42.7
+    },
+    "SERVER_5XX": {
+      "fails": 398,
+      "recovered_pct": 65.83
+    },
+    "SMS_CODE_MISMATCH": {
+      "fails": 602,
+      "recovered_pct": 54.82
+    }
+  },
+  "id_mismatch_vs_others": {
+    "id_mismatch_pct": 19.06,
+    "others_pct": 49.37,
+    "p_value": 5.016135742721097e-36
+  },
+  "logit": {
+    "channel[T.referral]": {
+      "coef": 0.35848089248429144,
+      "odds_ratio": 1.4311536860753509,
+      "ci": [
+        1.291903775411124,
+        1.5854128706414394
+      ],
+      "p_value": 6.7034872734543785e-12
+    },
+    "channel[T.paid_search]": {
+      "coef": -0.49494164013332,
+      "odds_ratio": 0.6096064828112722,
+      "ci": [
+        0.5555891628223003,
+        0.6688756526454942
+      ],
+      "p_value": 1.3891202760836572e-25
+    },
+    "channel[T.sns_ad]": {
+      "coef": -0.8152119939221342,
+      "odds_ratio": 0.44254550045997076,
+      "ci": [
+        0.40344500222171775,
+        0.48543548414000753
+      ],
+      "p_value": 7.541582318330858e-67
+    },
+    "channel[T.affiliate]": {
+      "coef": -0.3302124486622405,
+      "odds_ratio": 0.7187710152694646,
+      "ci": [
+        0.6399302250862667,
+        0.807325161617193
+      ],
+      "p_value": 2.53967916728042e-08
+    },
+    "is_android": {
+      "coef": -0.176531684936228,
+      "odds_ratio": 0.8381722213010646,
+      "ci": [
+        0.7844184546717833,
+        0.8956095670323244
+      ],
+      "p_value": 1.7879103014749327e-07
+    },
+    "is_night": {
+      "coef": -0.2934734276456552,
+      "odds_ratio": 0.7456690367827171,
+      "ci": [
+        0.6548024934694109,
+        0.8491450749834993
+      ],
+      "p_value": 9.583706712357562e-06
+    }
+  },
+  "logit_n": 15000,
+  "multiple_comparison": {
+    "OS 전환율 차이": {
+      "raw": 2.943920282145699e-07,
+      "bh": 3.4345736625033154e-07
+    },
+    "채널별 전환율 차이": {
+      "raw": 1.0646046931062478e-120,
+      "bh": 7.452232851743735e-120
+    },
+    "시간대(새벽) 전환율 차이": {
+      "raw": 2.6871973718123895e-06,
+      "bh": 2.6871973718123895e-06
+    },
+    "본인인증 실패율 새벽 vs 주간": {
+      "raw": 3.32004885377777e-24,
+      "bh": 7.746780658814797e-24
+    },
+    "신분증 지연 구간별 전환율": {
+      "raw": 5.45646285058076e-10,
+      "bh": 8.001439120758937e-10
+    },
+    "신분증 지연 추세": {
+      "raw": 5.715313657684955e-10,
+      "bh": 8.001439120758937e-10
+    },
+    "ID_MISMATCH 회복률": {
+      "raw": 5.016135742721097e-36,
+      "bh": 1.755647509952384e-35
+    }
+  },
+  "action_android": {
+    "ios_pass5_pct": 89.43,
+    "android_pass5_pct": 84.16,
+    "gap_pctp": 5.27,
+    "android_users_reaching_step5": 5877,
+    "ios_pass6_pct": 93.91,
+    "android_pass6_pct": 93.87,
+    "added_accounts": 279,
+    "new_conversion_pct": 58.3
+  },
+  "action_channel": {
+    "sns_n": 3038,
+    "sns_pct": 42.33,
+    "organic_pct": 62.33,
+    "gap_pctp": 20.0,
+    "added_half": 304,
+    "added_full": 608,
+    "new_conversion_half_pct": 58.47,
+    "new_conversion_full_pct": 60.49
+  },
+  "action_night_auth": {
+    "night_pass4_pct": 90.64,
+    "day_pass4_pct": 93.32,
+    "night_users": 1022,
+    "added_accounts": 15,
+    "new_conversion_pct": 56.54
+  },
+  "action_id_mismatch": {
+    "current_recovery_pct": 19.06,
+    "fail_events": 467,
+    "added_accounts": 139,
+    "step7_to_8_pct": 95.98
+  },
+  "ab_sample": {
+    "+2%p": 9593,
+    "+3%p": 4250,
+    "+5%p": 1519
+  },
+  "ab_sample_android_step6": 648,
+  "ab_timeline": {
+    "segment_weeks": 2,
+    "overall_weeks": 17,
+    "daily_users": 163.0,
+    "daily_step5": 118.0
+  }
+}

@@ -1,0 +1,5 @@
+id_capture_latency_bucket,sessions_reaching_id,converted_sessions,conversion_pct
+1) <1s,2339,1809.0,77.34
+2) 1~2s,5373,4070.0,75.75
+3) 2~4s,2658,1950.0,73.36
+4) 4s+,412,267.0,64.81
